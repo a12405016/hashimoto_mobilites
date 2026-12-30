@@ -7,7 +7,7 @@ const SCULPTURES = [
     {
         id: 1,
         name: "スマートグラス",
-        image: "images/OOPARTS03.png",
+        image: "images/OOPARTS01.png",
         story: "高性能コンピュータを搭載した眼鏡。目に映る景色を自動で解析し、ユーザーが欲している情報をピックアップして表示する。外国語の翻訳機能に特に需要があり、文字や音声を自動翻訳しリアルタイムで表示してくれる。小さくD.B.C.Bの刻印がある。",
         link: "https://www.yamaha-motor.co.jp/mobilites/",
         audio: "audio/2040_talk01.mp3",
@@ -25,7 +25,7 @@ const SCULPTURES = [
     {
         id: 3,
         name: "スマートリング",
-        image: "images/OOPARTS01.png",
+        image: "images/OOPARTS03.png",
         story: "脈拍から口座番号まで、あらゆる情報を記憶できる指輪。リニア乗車時の乗車券情報もそこには収められている。手をかざすだけで改札を通れる優れもの。心拍に異常が見受けられた時、自動で医療機関へ報告してくれる。内側にはD.B.C.Bの刻印がある。",
         link: "https://www.yamaha-motor.co.jp/mobilites/",
         audio: "audio/2040_talk03.mp3",
